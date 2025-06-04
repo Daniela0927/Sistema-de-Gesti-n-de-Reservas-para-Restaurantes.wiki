@@ -1,0 +1,1 @@
+Los pequeños restaurantes independientes necesitan un sistema sencillo para gestionar reservas de clientes, ya que los sistemas existentes son demasiado complejos o costosos. Actualmente muchos usan libretas físicas o mensajes de WhatsApp, lo que genera desorganización y pérdida de información.

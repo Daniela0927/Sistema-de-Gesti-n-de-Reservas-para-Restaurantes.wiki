@@ -4,7 +4,7 @@ Atributos de calidad:
 
 * Usabilidad: Interfaz operable en 3 clicks máximo para acciones frecuentes
 
-Rendimiento: Carga inicial <1.5s en conexiones 3G
+* Rendimiento: Carga inicial <1.5s en conexiones 3G
 ***
 
 

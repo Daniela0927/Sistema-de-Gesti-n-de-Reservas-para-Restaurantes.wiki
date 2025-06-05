@@ -1,5 +1,5 @@
 
-![image](https://github.com/user-attachments/assets/ea6fa07c-f6fc-43f6-8ff3-21c620af2839)
+![image](https://github.com/user-attachments/assets/886ad39e-c095-4f45-afe2-8bb86e3e0026)
 
 ***
 Explicación:
